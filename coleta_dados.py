@@ -20,7 +20,7 @@ def gerar_resumo_estatistico(df, nome_recurso):
         total = pd.to_numeric(df[col_encontrada], errors='coerce').sum()
         print(f"💰 Valor Total Movimentado: R$ {total:,.2f}")
     
-    # Mostrar as 5 primeiras colunas para o professor ver a estrutura
+    # Mostrar as 5 primeiras colunas
     print(f"📋 Colunas Identificadas: {', '.join(df.columns[:5])}...")
     print("-" * 40)
 
